@@ -1,0 +1,3758 @@
+[
+ {
+  "id": "t0124",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0124.m4a",
+  "repo": "timegem-music",
+  "src": "D:\\音乐修养大全\\睡眠古典音乐\\Aldo Ciccolini - Gymnopedies 1.flac"
+ },
+ {
+  "id": "t0125",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0125.m4a",
+  "repo": "timegem-music",
+  "src": "D:\\音乐修养大全\\睡眠古典音乐\\Aldo Ciccolini - Gymnopedies 2.flac"
+ },
+ {
+  "id": "t0126",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0126.m4a",
+  "repo": "timegem-music",
+  "src": "D:\\音乐修养大全\\睡眠古典音乐\\Aldo Ciccolini - Gymnopedies 3.flac"
+ },
+ {
+  "id": "t0127",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0127.m4a",
+  "repo": "timegem-music",
+  "src": "D:\\音乐修养大全\\睡眠古典音乐\\勃拉姆斯摇篮曲_(哄睡版).flac"
+ },
+ {
+  "id": "t0128",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0128.m4a",
+  "repo": "timegem-music",
+  "src": "D:\\音乐修养大全\\睡眠古典音乐\\哥德堡-平缓段1.flac"
+ },
+ {
+  "id": "t0129",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0129.m4a",
+  "repo": "timegem-music",
+  "src": "D:\\音乐修养大全\\睡眠古典音乐\\小夜曲-平缓段1.flac"
+ },
+ {
+  "id": "t0130",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0130.m4a",
+  "repo": "timegem-music",
+  "src": "D:\\音乐修养大全\\睡眠古典音乐\\小夜曲-平缓段2.flac"
+ },
+ {
+  "id": "t0131",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0131.m4a",
+  "repo": "timegem-music",
+  "src": "D:\\音乐修养大全\\睡眠古典音乐\\德彪西_月光_(钢琴版).flac"
+ },
+ {
+  "id": "t0132",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0132.m4a",
+  "repo": "timegem-music",
+  "src": "D:\\音乐修养大全\\睡眠古典音乐\\肖邦夜曲II-平缓段1.flac"
+ },
+ {
+  "id": "t0133",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0133.m4a",
+  "repo": "timegem-music",
+  "src": "D:\\音乐修养大全\\睡眠古典音乐\\莫扎特协奏曲-平缓段1.flac"
+ },
+ {
+  "id": "t0134",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0134.m4a",
+  "repo": "timegem-music",
+  "src": "D:\\音乐修养大全\\睡眠古典音乐\\莫扎特协奏曲-平缓段2.flac"
+ },
+ {
+  "id": "t0135",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0135.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\001.Paillard.-.Famous.Baroque.Melodies.flac"
+ },
+ {
+  "id": "t0136",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0136.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\001.Paillard.-.Famous.Baroque.Melodies.flac"
+ },
+ {
+  "id": "t0137",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0137.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\001.Paillard.-.Famous.Baroque.Melodies.flac"
+ },
+ {
+  "id": "t0138",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0138.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\001.Paillard.-.Famous.Baroque.Melodies.flac"
+ },
+ {
+  "id": "t0139",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0139.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\001.Paillard.-.Famous.Baroque.Melodies.flac"
+ },
+ {
+  "id": "t0140",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0140.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\001.Paillard.-.Famous.Baroque.Melodies.flac"
+ },
+ {
+  "id": "t0141",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0141.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\001.Paillard.-.Famous.Baroque.Melodies.flac"
+ },
+ {
+  "id": "t0142",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0142.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\001.Paillard.-.Famous.Baroque.Melodies.flac"
+ },
+ {
+  "id": "t0143",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0143.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\003.Koopman.-.J.S.Bach.Orchestral.Suites.flac"
+ },
+ {
+  "id": "t0144",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0144.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\003.Koopman.-.J.S.Bach.Orchestral.Suites.flac"
+ },
+ {
+  "id": "t0145",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0145.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\003.Koopman.-.J.S.Bach.Orchestral.Suites.flac"
+ },
+ {
+  "id": "t0146",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0146.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\003.Koopman.-.J.S.Bach.Orchestral.Suites.flac"
+ },
+ {
+  "id": "t0147",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0147.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\003.Koopman.-.J.S.Bach.Orchestral.Suites.flac"
+ },
+ {
+  "id": "t0148",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0148.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\003.Koopman.-.J.S.Bach.Orchestral.Suites.flac"
+ },
+ {
+  "id": "t0149",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0149.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\003.Koopman.-.J.S.Bach.Orchestral.Suites.flac"
+ },
+ {
+  "id": "t0150",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0150.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\003.Koopman.-.J.S.Bach.Orchestral.Suites.flac"
+ },
+ {
+  "id": "t0151",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0151.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\005.Starker.-.Bach.Suites.for.Solo.Cello.Disc.1.flac"
+ },
+ {
+  "id": "t0152",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0152.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\005.Starker.-.Bach.Suites.for.Solo.Cello.Disc.1.flac"
+ },
+ {
+  "id": "t0153",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0153.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\005.Starker.-.Bach.Suites.for.Solo.Cello.Disc.1.flac"
+ },
+ {
+  "id": "t0154",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0154.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\005.Starker.-.Bach.Suites.for.Solo.Cello.Disc.1.flac"
+ },
+ {
+  "id": "t0155",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0155.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\005.Starker.-.Bach.Suites.for.Solo.Cello.Disc.1.flac"
+ },
+ {
+  "id": "t0156",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0156.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\005.Starker.-.Bach.Suites.for.Solo.Cello.Disc.1.flac"
+ },
+ {
+  "id": "t0157",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0157.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\005.Starker.-.Bach.Suites.for.Solo.Cello.Disc.1.flac"
+ },
+ {
+  "id": "t0158",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0158.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\005.Starker.-.Bach.Suites.for.Solo.Cello.Disc.2.flac"
+ },
+ {
+  "id": "t0159",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0159.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\005.Starker.-.Bach.Suites.for.Solo.Cello.Disc.2.flac"
+ },
+ {
+  "id": "t0160",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0160.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\005.Starker.-.Bach.Suites.for.Solo.Cello.Disc.2.flac"
+ },
+ {
+  "id": "t0161",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0161.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\005.Starker.-.Bach.Suites.for.Solo.Cello.Disc.2.flac"
+ },
+ {
+  "id": "t0162",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0162.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\005.Starker.-.Bach.Suites.for.Solo.Cello.Disc.2.flac"
+ },
+ {
+  "id": "t0163",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0163.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\005.Starker.-.Bach.Suites.for.Solo.Cello.Disc.2.flac"
+ },
+ {
+  "id": "t0164",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0164.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\005.Starker.-.Bach.Suites.for.Solo.Cello.Disc.2.flac"
+ },
+ {
+  "id": "t0165",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0165.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\005.Starker.-.Bach.Suites.for.Solo.Cello.Disc.2.flac"
+ },
+ {
+  "id": "t0166",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0166.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\006.Serkin.-.J.S.Bach.Inventions.Sinfonias.flac"
+ },
+ {
+  "id": "t0167",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0167.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\006.Serkin.-.J.S.Bach.Inventions.Sinfonias.flac"
+ },
+ {
+  "id": "t0168",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0168.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\006.Serkin.-.J.S.Bach.Inventions.Sinfonias.flac"
+ },
+ {
+  "id": "t0169",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0169.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\006.Serkin.-.J.S.Bach.Inventions.Sinfonias.flac"
+ },
+ {
+  "id": "t0170",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0170.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\006.Serkin.-.J.S.Bach.Inventions.Sinfonias.flac"
+ },
+ {
+  "id": "t0171",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0171.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\006.Serkin.-.J.S.Bach.Inventions.Sinfonias.flac"
+ },
+ {
+  "id": "t0172",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0172.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\006.Serkin.-.J.S.Bach.Inventions.Sinfonias.flac"
+ },
+ {
+  "id": "t0173",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0173.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\006.Serkin.-.J.S.Bach.Inventions.Sinfonias.flac"
+ },
+ {
+  "id": "t0174",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0174.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\007.Serkin.-.J.S.Bach.Goldberg.Variations.flac"
+ },
+ {
+  "id": "t0175",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0175.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\007.Serkin.-.J.S.Bach.Goldberg.Variations.flac"
+ },
+ {
+  "id": "t0176",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0176.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\007.Serkin.-.J.S.Bach.Goldberg.Variations.flac"
+ },
+ {
+  "id": "t0177",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0177.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\007.Serkin.-.J.S.Bach.Goldberg.Variations.flac"
+ },
+ {
+  "id": "t0178",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0178.m4a",
+  "repo": "timegem-baroque",
+  "src": "D:\\音乐修养大全\\巴洛克时期\\007.Serkin.-.J.S.Bach.Goldberg.Variations.flac"
+ },
+ {
+  "id": "t0179",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0179.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\008.Wand.-.Mozart.Symphonies.Nos.39,.40.&.41.flac"
+ },
+ {
+  "id": "t0180",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0180.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\008.Wand.-.Mozart.Symphonies.Nos.39,.40.&.41.flac"
+ },
+ {
+  "id": "t0181",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0181.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\008.Wand.-.Mozart.Symphonies.Nos.39,.40.&.41.flac"
+ },
+ {
+  "id": "t0182",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0182.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\008.Wand.-.Mozart.Symphonies.Nos.39,.40.&.41.flac"
+ },
+ {
+  "id": "t0183",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0183.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\008.Wand.-.Mozart.Symphonies.Nos.39,.40.&.41.flac"
+ },
+ {
+  "id": "t0184",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0184.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\008.Wand.-.Mozart.Symphonies.Nos.39,.40.&.41.flac"
+ },
+ {
+  "id": "t0185",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0185.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\008.Wand.-.Mozart.Symphonies.Nos.39,.40.&.41.flac"
+ },
+ {
+  "id": "t0186",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0186.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\008.Wand.-.Mozart.Symphonies.Nos.39,.40.&.41.flac"
+ },
+ {
+  "id": "t0187",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0187.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\009.Davis.-.Mozart.Eine.kleine.Nachtmusik.&.3.Overtures.flac"
+ },
+ {
+  "id": "t0188",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0188.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\009.Davis.-.Mozart.Eine.kleine.Nachtmusik.&.3.Overtures.flac"
+ },
+ {
+  "id": "t0189",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0189.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\009.Davis.-.Mozart.Eine.kleine.Nachtmusik.&.3.Overtures.flac"
+ },
+ {
+  "id": "t0190",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0190.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\009.Davis.-.Mozart.Eine.kleine.Nachtmusik.&.3.Overtures.flac"
+ },
+ {
+  "id": "t0191",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0191.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\009.Davis.-.Mozart.Eine.kleine.Nachtmusik.&.3.Overtures.flac"
+ },
+ {
+  "id": "t0192",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0192.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\009.Davis.-.Mozart.Eine.kleine.Nachtmusik.&.3.Overtures.flac"
+ },
+ {
+  "id": "t0193",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0193.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\009.Davis.-.Mozart.Eine.kleine.Nachtmusik.&.3.Overtures.flac"
+ },
+ {
+  "id": "t0194",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0194.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\009.Davis.-.Mozart.Eine.kleine.Nachtmusik.&.3.Overtures.flac"
+ },
+ {
+  "id": "t0195",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0195.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\010.Larrocha.&.Davis.-.Mozart.Piano.Concertos.Nos.20.&.21.flac"
+ },
+ {
+  "id": "t0196",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0196.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\010.Larrocha.&.Davis.-.Mozart.Piano.Concertos.Nos.20.&.21.flac"
+ },
+ {
+  "id": "t0197",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0197.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\010.Larrocha.&.Davis.-.Mozart.Piano.Concertos.Nos.20.&.21.flac"
+ },
+ {
+  "id": "t0198",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0198.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\010.Larrocha.&.Davis.-.Mozart.Piano.Concertos.Nos.20.&.21.flac"
+ },
+ {
+  "id": "t0199",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0199.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\010.Larrocha.&.Davis.-.Mozart.Piano.Concertos.Nos.20.&.21.flac"
+ },
+ {
+  "id": "t0200",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0200.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\011.Larrocha.&.Davis.-.Mozart.Piano.Concertos.Nos.23.&.24.flac"
+ },
+ {
+  "id": "t0201",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0201.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\011.Larrocha.&.Davis.-.Mozart.Piano.Concertos.Nos.23.&.24.flac"
+ },
+ {
+  "id": "t0202",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0202.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\011.Larrocha.&.Davis.-.Mozart.Piano.Concertos.Nos.23.&.24.flac"
+ },
+ {
+  "id": "t0203",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0203.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\011.Larrocha.&.Davis.-.Mozart.Piano.Concertos.Nos.23.&.24.flac"
+ },
+ {
+  "id": "t0204",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0204.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\011.Larrocha.&.Davis.-.Mozart.Piano.Concertos.Nos.23.&.24.flac"
+ },
+ {
+  "id": "t0205",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0205.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\013.Galway.-.Mozart.Flute.Concertos.Nos.1.&.2.Concerto.for.Flute.&.Harp.flac"
+ },
+ {
+  "id": "t0206",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0206.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\013.Galway.-.Mozart.Flute.Concertos.Nos.1.&.2.Concerto.for.Flute.&.Harp.flac"
+ },
+ {
+  "id": "t0207",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0207.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\013.Galway.-.Mozart.Flute.Concertos.Nos.1.&.2.Concerto.for.Flute.&.Harp.flac"
+ },
+ {
+  "id": "t0208",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0208.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\013.Galway.-.Mozart.Flute.Concertos.Nos.1.&.2.Concerto.for.Flute.&.Harp.flac"
+ },
+ {
+  "id": "t0209",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0209.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\013.Galway.-.Mozart.Flute.Concertos.Nos.1.&.2.Concerto.for.Flute.&.Harp.flac"
+ },
+ {
+  "id": "t0210",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0210.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\013.Galway.-.Mozart.Flute.Concertos.Nos.1.&.2.Concerto.for.Flute.&.Harp.flac"
+ },
+ {
+  "id": "t0211",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0211.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\013.Galway.-.Mozart.Flute.Concertos.Nos.1.&.2.Concerto.for.Flute.&.Harp.flac"
+ },
+ {
+  "id": "t0212",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0212.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\013.Galway.-.Mozart.Flute.Concertos.Nos.1.&.2.Concerto.for.Flute.&.Harp.flac"
+ },
+ {
+  "id": "t0213",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0213.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\014.Tokyo.String.Quartet.-.Mozart.Clarinet.Concerto.&.Quintet.flac"
+ },
+ {
+  "id": "t0214",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0214.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\014.Tokyo.String.Quartet.-.Mozart.Clarinet.Concerto.&.Quintet.flac"
+ },
+ {
+  "id": "t0215",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0215.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\014.Tokyo.String.Quartet.-.Mozart.Clarinet.Concerto.&.Quintet.flac"
+ },
+ {
+  "id": "t0216",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0216.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\014.Tokyo.String.Quartet.-.Mozart.Clarinet.Concerto.&.Quintet.flac"
+ },
+ {
+  "id": "t0217",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0217.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\014.Tokyo.String.Quartet.-.Mozart.Clarinet.Concerto.&.Quintet.flac"
+ },
+ {
+  "id": "t0218",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0218.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\014.Tokyo.String.Quartet.-.Mozart.Clarinet.Concerto.&.Quintet.flac"
+ },
+ {
+  "id": "t0219",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0219.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\015.Tokyo.String.Quartet.&.Galway.-.Mozart.Flute.Quartets.flac"
+ },
+ {
+  "id": "t0220",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0220.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\015.Tokyo.String.Quartet.&.Galway.-.Mozart.Flute.Quartets.flac"
+ },
+ {
+  "id": "t0221",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0221.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\015.Tokyo.String.Quartet.&.Galway.-.Mozart.Flute.Quartets.flac"
+ },
+ {
+  "id": "t0222",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0222.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\015.Tokyo.String.Quartet.&.Galway.-.Mozart.Flute.Quartets.flac"
+ },
+ {
+  "id": "t0223",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0223.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\015.Tokyo.String.Quartet.&.Galway.-.Mozart.Flute.Quartets.flac"
+ },
+ {
+  "id": "t0224",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0224.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\015.Tokyo.String.Quartet.&.Galway.-.Mozart.Flute.Quartets.flac"
+ },
+ {
+  "id": "t0225",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0225.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\016.Larrocha.-.Mozart.Piano.Sonatas.flac"
+ },
+ {
+  "id": "t0226",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0226.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\016.Larrocha.-.Mozart.Piano.Sonatas.flac"
+ },
+ {
+  "id": "t0227",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0227.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\016.Larrocha.-.Mozart.Piano.Sonatas.flac"
+ },
+ {
+  "id": "t0228",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0228.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\016.Larrocha.-.Mozart.Piano.Sonatas.flac"
+ },
+ {
+  "id": "t0229",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0229.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\016.Larrocha.-.Mozart.Piano.Sonatas.flac"
+ },
+ {
+  "id": "t0230",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0230.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\016.Larrocha.-.Mozart.Piano.Sonatas.flac"
+ },
+ {
+  "id": "t0231",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0231.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\016.Larrocha.-.Mozart.Piano.Sonatas.flac"
+ },
+ {
+  "id": "t0232",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0232.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\017.Wand.-.Beethoven.Symphonies.Nos.5.&.6.Pastoral.flac"
+ },
+ {
+  "id": "t0233",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0233.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\017.Wand.-.Beethoven.Symphonies.Nos.5.&.6.Pastoral.flac"
+ },
+ {
+  "id": "t0234",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0234.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\017.Wand.-.Beethoven.Symphonies.Nos.5.&.6.Pastoral.flac"
+ },
+ {
+  "id": "t0235",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0235.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\017.Wand.-.Beethoven.Symphonies.Nos.5.&.6.Pastoral.flac"
+ },
+ {
+  "id": "t0236",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0236.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\017.Wand.-.Beethoven.Symphonies.Nos.5.&.6.Pastoral.flac"
+ },
+ {
+  "id": "t0237",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0237.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\017.Wand.-.Beethoven.Symphonies.Nos.5.&.6.Pastoral.flac"
+ },
+ {
+  "id": "t0238",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0238.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\017.Wand.-.Beethoven.Symphonies.Nos.5.&.6.Pastoral.flac"
+ },
+ {
+  "id": "t0239",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0239.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\017.Wand.-.Beethoven.Symphonies.Nos.5.&.6.Pastoral.flac"
+ },
+ {
+  "id": "t0240",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0240.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\018.Wand.-.Beethoven.Symphony.No.9.flac"
+ },
+ {
+  "id": "t0241",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0241.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\018.Wand.-.Beethoven.Symphony.No.9.flac"
+ },
+ {
+  "id": "t0242",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0242.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\018.Wand.-.Beethoven.Symphony.No.9.flac"
+ },
+ {
+  "id": "t0243",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0243.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\018.Wand.-.Beethoven.Symphony.No.9.flac"
+ },
+ {
+  "id": "t0244",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0244.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\018.Wand.-.Beethoven.Symphony.No.9.flac"
+ },
+ {
+  "id": "t0245",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0245.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\018.Wand.-.Beethoven.Symphony.No.9.flac"
+ },
+ {
+  "id": "t0246",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0246.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\019.Wand.-.Beethoven.Symphony.No.3.&.Schubert.Symphony.No.8.flac"
+ },
+ {
+  "id": "t0247",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0247.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\019.Wand.-.Beethoven.Symphony.No.3.&.Schubert.Symphony.No.8.flac"
+ },
+ {
+  "id": "t0248",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0248.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\019.Wand.-.Beethoven.Symphony.No.3.&.Schubert.Symphony.No.8.flac"
+ },
+ {
+  "id": "t0249",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0249.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\019.Wand.-.Beethoven.Symphony.No.3.&.Schubert.Symphony.No.8.flac"
+ },
+ {
+  "id": "t0250",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0250.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\019.Wand.-.Beethoven.Symphony.No.3.&.Schubert.Symphony.No.8.flac"
+ },
+ {
+  "id": "t0251",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0251.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\019.Wand.-.Beethoven.Symphony.No.3.&.Schubert.Symphony.No.8.flac"
+ },
+ {
+  "id": "t0252",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0252.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\019.Wand.-.Beethoven.Symphony.No.3.&.Schubert.Symphony.No.8.flac"
+ },
+ {
+  "id": "t0253",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0253.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\020.Rubinstein.&.Barenboim.-.Beethoven.Piano.Concerto.No.5.'Emperor'.flac"
+ },
+ {
+  "id": "t0254",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0254.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\020.Rubinstein.&.Barenboim.-.Beethoven.Piano.Concerto.No.5.'Emperor'.flac"
+ },
+ {
+  "id": "t0255",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0255.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\020.Rubinstein.&.Barenboim.-.Beethoven.Piano.Concerto.No.5.'Emperor'.flac"
+ },
+ {
+  "id": "t0256",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0256.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\020.Rubinstein.&.Barenboim.-.Beethoven.Piano.Concerto.No.5.'Emperor'.flac"
+ },
+ {
+  "id": "t0257",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0257.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\020.Rubinstein.&.Barenboim.-.Beethoven.Piano.Concerto.No.5.'Emperor'.flac"
+ },
+ {
+  "id": "t0258",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0258.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\020.Rubinstein.&.Barenboim.-.Beethoven.Piano.Concerto.No.5.'Emperor'.flac"
+ },
+ {
+  "id": "t0259",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0259.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\023.Rubinstein.-.Beethoven.Great.Piano.Sonatas.flac"
+ },
+ {
+  "id": "t0260",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0260.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\023.Rubinstein.-.Beethoven.Great.Piano.Sonatas.flac"
+ },
+ {
+  "id": "t0261",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0261.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\023.Rubinstein.-.Beethoven.Great.Piano.Sonatas.flac"
+ },
+ {
+  "id": "t0262",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0262.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\023.Rubinstein.-.Beethoven.Great.Piano.Sonatas.flac"
+ },
+ {
+  "id": "t0263",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0263.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\023.Rubinstein.-.Beethoven.Great.Piano.Sonatas.flac"
+ },
+ {
+  "id": "t0264",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0264.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\023.Rubinstein.-.Beethoven.Great.Piano.Sonatas.flac"
+ },
+ {
+  "id": "t0265",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0265.m4a",
+  "repo": "timegem-classical",
+  "src": "D:\\音乐修养大全\\古典主义时期\\023.Rubinstein.-.Beethoven.Great.Piano.Sonatas.flac"
+ },
+ {
+  "id": "t0266",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0266.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\024.Abbado.-.Rossini.&.Verdi.Overtures.flac"
+ },
+ {
+  "id": "t0267",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0267.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\024.Abbado.-.Rossini.&.Verdi.Overtures.flac"
+ },
+ {
+  "id": "t0268",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0268.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\024.Abbado.-.Rossini.&.Verdi.Overtures.flac"
+ },
+ {
+  "id": "t0269",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0269.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\024.Abbado.-.Rossini.&.Verdi.Overtures.flac"
+ },
+ {
+  "id": "t0270",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0270.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\024.Abbado.-.Rossini.&.Verdi.Overtures.flac"
+ },
+ {
+  "id": "t0271",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0271.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\024.Abbado.-.Rossini.&.Verdi.Overtures.flac"
+ },
+ {
+  "id": "t0272",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0272.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\024.Abbado.-.Rossini.&.Verdi.Overtures.flac"
+ },
+ {
+  "id": "t0273",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0273.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\024.Abbado.-.Rossini.&.Verdi.Overtures.flac"
+ },
+ {
+  "id": "t0274",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0274.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\025.Wand.-.Schubert.Symphony.No.9.flac"
+ },
+ {
+  "id": "t0275",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0275.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\025.Wand.-.Schubert.Symphony.No.9.flac"
+ },
+ {
+  "id": "t0276",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0276.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\025.Wand.-.Schubert.Symphony.No.9.flac"
+ },
+ {
+  "id": "t0277",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0277.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\025.Wand.-.Schubert.Symphony.No.9.flac"
+ },
+ {
+  "id": "t0278",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0278.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\025.Wand.-.Schubert.Symphony.No.9.flac"
+ },
+ {
+  "id": "t0279",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0279.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\026.Tokyo.String.Quartet.-.Schubert.String.Quartet.No.14.flac"
+ },
+ {
+  "id": "t0280",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0280.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\026.Tokyo.String.Quartet.-.Schubert.String.Quartet.No.14.flac"
+ },
+ {
+  "id": "t0281",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0281.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\026.Tokyo.String.Quartet.-.Schubert.String.Quartet.No.14.flac"
+ },
+ {
+  "id": "t0282",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0282.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\026.Tokyo.String.Quartet.-.Schubert.String.Quartet.No.14.flac"
+ },
+ {
+  "id": "t0283",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0283.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\026.Tokyo.String.Quartet.-.Schubert.String.Quartet.No.14.flac"
+ },
+ {
+  "id": "t0284",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0284.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\026.Tokyo.String.Quartet.-.Schubert.String.Quartet.No.14.flac"
+ },
+ {
+  "id": "t0285",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0285.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\026.Tokyo.String.Quartet.-.Schubert.String.Quartet.No.14.flac"
+ },
+ {
+  "id": "t0286",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0286.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\027.Bashmet.-.Schubert.Arpeggione.Sonata.flac"
+ },
+ {
+  "id": "t0287",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0287.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\027.Bashmet.-.Schubert.Arpeggione.Sonata.flac"
+ },
+ {
+  "id": "t0288",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0288.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\027.Bashmet.-.Schubert.Arpeggione.Sonata.flac"
+ },
+ {
+  "id": "t0289",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0289.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\027.Bashmet.-.Schubert.Arpeggione.Sonata.flac"
+ },
+ {
+  "id": "t0290",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0290.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\027.Bashmet.-.Schubert.Arpeggione.Sonata.flac"
+ },
+ {
+  "id": "t0291",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0291.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\027.Bashmet.-.Schubert.Arpeggione.Sonata.flac"
+ },
+ {
+  "id": "t0292",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0292.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\027.Bashmet.-.Schubert.Arpeggione.Sonata.flac"
+ },
+ {
+  "id": "t0293",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0293.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\028.Thomas.-.Berlioz.Symphony.fantastique.flac"
+ },
+ {
+  "id": "t0294",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0294.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\028.Thomas.-.Berlioz.Symphony.fantastique.flac"
+ },
+ {
+  "id": "t0295",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0295.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\028.Thomas.-.Berlioz.Symphony.fantastique.flac"
+ },
+ {
+  "id": "t0296",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0296.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\028.Thomas.-.Berlioz.Symphony.fantastique.flac"
+ },
+ {
+  "id": "t0297",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0297.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\028.Thomas.-.Berlioz.Symphony.fantastique.flac"
+ },
+ {
+  "id": "t0298",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0298.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\028.Thomas.-.Berlioz.Symphony.fantastique.flac"
+ },
+ {
+  "id": "t0299",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0299.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\028.Thomas.-.Berlioz.Symphony.fantastique.flac"
+ },
+ {
+  "id": "t0300",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0300.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\028.Thomas.-.Berlioz.Symphony.fantastique.flac"
+ },
+ {
+  "id": "t0301",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0301.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\030.Rubinstein.-.Chopin.Piano.Concertos.No.1.&.No.2.flac"
+ },
+ {
+  "id": "t0302",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0302.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\030.Rubinstein.-.Chopin.Piano.Concertos.No.1.&.No.2.flac"
+ },
+ {
+  "id": "t0303",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0303.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\030.Rubinstein.-.Chopin.Piano.Concertos.No.1.&.No.2.flac"
+ },
+ {
+  "id": "t0304",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0304.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\030.Rubinstein.-.Chopin.Piano.Concertos.No.1.&.No.2.flac"
+ },
+ {
+  "id": "t0305",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0305.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\030.Rubinstein.-.Chopin.Piano.Concertos.No.1.&.No.2.flac"
+ },
+ {
+  "id": "t0306",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0306.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\030.Rubinstein.-.Chopin.Piano.Concertos.No.1.&.No.2.flac"
+ },
+ {
+  "id": "t0307",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0307.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\030.Rubinstein.-.Chopin.Piano.Concertos.No.1.&.No.2.flac"
+ },
+ {
+  "id": "t0308",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0308.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\031.Rubinstein.-.The.Chopin.Collection.Nocturnes.Disc.1.flac"
+ },
+ {
+  "id": "t0309",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0309.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\031.Rubinstein.-.The.Chopin.Collection.Nocturnes.Disc.1.flac"
+ },
+ {
+  "id": "t0310",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0310.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\031.Rubinstein.-.The.Chopin.Collection.Nocturnes.Disc.1.flac"
+ },
+ {
+  "id": "t0311",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0311.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\031.Rubinstein.-.The.Chopin.Collection.Nocturnes.Disc.1.flac"
+ },
+ {
+  "id": "t0312",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0312.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\031.Rubinstein.-.The.Chopin.Collection.Nocturnes.Disc.1.flac"
+ },
+ {
+  "id": "t0313",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0313.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\032.Rubinstein.-.The.Chopin.Collection.Nocturnes.Disc.2.flac"
+ },
+ {
+  "id": "t0314",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0314.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\032.Rubinstein.-.The.Chopin.Collection.Nocturnes.Disc.2.flac"
+ },
+ {
+  "id": "t0315",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0315.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\032.Rubinstein.-.The.Chopin.Collection.Nocturnes.Disc.2.flac"
+ },
+ {
+  "id": "t0316",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0316.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\032.Rubinstein.-.The.Chopin.Collection.Nocturnes.Disc.2.flac"
+ },
+ {
+  "id": "t0317",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0317.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\033.Rubinstein.-.Chopin.14.Waltzes.flac"
+ },
+ {
+  "id": "t0318",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0318.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\033.Rubinstein.-.Chopin.14.Waltzes.flac"
+ },
+ {
+  "id": "t0319",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0319.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\033.Rubinstein.-.Chopin.14.Waltzes.flac"
+ },
+ {
+  "id": "t0320",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0320.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\033.Rubinstein.-.Chopin.14.Waltzes.flac"
+ },
+ {
+  "id": "t0321",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0321.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\034.Rubinstein.-.Chopin.7.Polonaises.flac"
+ },
+ {
+  "id": "t0322",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0322.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\034.Rubinstein.-.Chopin.7.Polonaises.flac"
+ },
+ {
+  "id": "t0323",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0323.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\034.Rubinstein.-.Chopin.7.Polonaises.flac"
+ },
+ {
+  "id": "t0324",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0324.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\034.Rubinstein.-.Chopin.7.Polonaises.flac"
+ },
+ {
+  "id": "t0325",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0325.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\035.Rubinstein.-.Chopin.Ballades.&.Scherzos.flac"
+ },
+ {
+  "id": "t0326",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0326.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\035.Rubinstein.-.Chopin.Ballades.&.Scherzos.flac"
+ },
+ {
+  "id": "t0327",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0327.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\035.Rubinstein.-.Chopin.Ballades.&.Scherzos.flac"
+ },
+ {
+  "id": "t0328",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0328.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\035.Rubinstein.-.Chopin.Ballades.&.Scherzos.flac"
+ },
+ {
+  "id": "t0329",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0329.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\035.Rubinstein.-.Chopin.Ballades.&.Scherzos.flac"
+ },
+ {
+  "id": "t0330",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0330.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\035.Rubinstein.-.Chopin.Ballades.&.Scherzos.flac"
+ },
+ {
+  "id": "t0331",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0331.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\035.Rubinstein.-.Chopin.Ballades.&.Scherzos.flac"
+ },
+ {
+  "id": "t0332",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0332.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\035.Rubinstein.-.Chopin.Ballades.&.Scherzos.flac"
+ },
+ {
+  "id": "t0333",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0333.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\036.Rubinstein.-.Chopin.4.Impromptus.&.etc.flac"
+ },
+ {
+  "id": "t0334",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0334.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\036.Rubinstein.-.Chopin.4.Impromptus.&.etc.flac"
+ },
+ {
+  "id": "t0335",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0335.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\036.Rubinstein.-.Chopin.4.Impromptus.&.etc.flac"
+ },
+ {
+  "id": "t0336",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0336.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\036.Rubinstein.-.Chopin.4.Impromptus.&.etc.flac"
+ },
+ {
+  "id": "t0337",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0337.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\036.Rubinstein.-.Chopin.4.Impromptus.&.etc.flac"
+ },
+ {
+  "id": "t0338",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0338.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\036.Rubinstein.-.Chopin.4.Impromptus.&.etc.flac"
+ },
+ {
+  "id": "t0339",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0339.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\036.Rubinstein.-.Chopin.4.Impromptus.&.etc.flac"
+ },
+ {
+  "id": "t0340",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0340.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\037.Rubinstein.-.Chopin.The.Mazurkas.Vol.1.flac"
+ },
+ {
+  "id": "t0341",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0341.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\037.Rubinstein.-.Chopin.The.Mazurkas.Vol.1.flac"
+ },
+ {
+  "id": "t0342",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0342.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\037.Rubinstein.-.Chopin.The.Mazurkas.Vol.1.flac"
+ },
+ {
+  "id": "t0343",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0343.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\037.Rubinstein.-.Chopin.The.Mazurkas.Vol.1.flac"
+ },
+ {
+  "id": "t0344",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0344.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\037.Rubinstein.-.Chopin.The.Mazurkas.Vol.1.flac"
+ },
+ {
+  "id": "t0345",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0345.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\037.Rubinstein.-.Chopin.The.Mazurkas.Vol.1.flac"
+ },
+ {
+  "id": "t0346",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0346.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\038.Rubinstein.-.Chopin.The.Mazurkas.Vol.2.flac"
+ },
+ {
+  "id": "t0347",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0347.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\038.Rubinstein.-.Chopin.The.Mazurkas.Vol.2.flac"
+ },
+ {
+  "id": "t0348",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0348.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\038.Rubinstein.-.Chopin.The.Mazurkas.Vol.2.flac"
+ },
+ {
+  "id": "t0349",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0349.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\038.Rubinstein.-.Chopin.The.Mazurkas.Vol.2.flac"
+ },
+ {
+  "id": "t0350",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0350.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\038.Rubinstein.-.Chopin.The.Mazurkas.Vol.2.flac"
+ },
+ {
+  "id": "t0351",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0351.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\038.Rubinstein.-.Chopin.The.Mazurkas.Vol.2.flac"
+ },
+ {
+  "id": "t0352",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0352.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\038.Rubinstein.-.Chopin.The.Mazurkas.Vol.2.flac"
+ },
+ {
+  "id": "t0353",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0353.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\038.Rubinstein.-.Chopin.The.Mazurkas.Vol.2.flac"
+ },
+ {
+  "id": "t0354",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0354.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\039.Rubinstein.-.Chopin.The.Sonatas.&.Fantaisie.flac"
+ },
+ {
+  "id": "t0355",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0355.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\039.Rubinstein.-.Chopin.The.Sonatas.&.Fantaisie.flac"
+ },
+ {
+  "id": "t0356",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0356.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\039.Rubinstein.-.Chopin.The.Sonatas.&.Fantaisie.flac"
+ },
+ {
+  "id": "t0357",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0357.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\039.Rubinstein.-.Chopin.The.Sonatas.&.Fantaisie.flac"
+ },
+ {
+  "id": "t0358",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0358.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\039.Rubinstein.-.Chopin.The.Sonatas.&.Fantaisie.flac"
+ },
+ {
+  "id": "t0359",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0359.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\039.Rubinstein.-.Chopin.The.Sonatas.&.Fantaisie.flac"
+ },
+ {
+  "id": "t0360",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0360.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\040.Rubinstein.-.The.Chopin.I.love.flac"
+ },
+ {
+  "id": "t0361",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0361.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\040.Rubinstein.-.The.Chopin.I.love.flac"
+ },
+ {
+  "id": "t0362",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0362.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\040.Rubinstein.-.The.Chopin.I.love.flac"
+ },
+ {
+  "id": "t0363",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0363.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\040.Rubinstein.-.The.Chopin.I.love.flac"
+ },
+ {
+  "id": "t0364",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0364.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\040.Rubinstein.-.The.Chopin.I.love.flac"
+ },
+ {
+  "id": "t0365",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0365.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\040.Rubinstein.-.The.Chopin.I.love.flac"
+ },
+ {
+  "id": "t0366",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0366.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\040.Rubinstein.-.The.Chopin.I.love.flac"
+ },
+ {
+  "id": "t0367",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0367.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\040.Rubinstein.-.The.Chopin.I.love.flac"
+ },
+ {
+  "id": "t0368",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0368.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\041.Kissin.-.Chopin.Recital.flac"
+ },
+ {
+  "id": "t0369",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0369.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\041.Kissin.-.Chopin.Recital.flac"
+ },
+ {
+  "id": "t0370",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0370.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\041.Kissin.-.Chopin.Recital.flac"
+ },
+ {
+  "id": "t0371",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0371.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\041.Kissin.-.Chopin.Recital.flac"
+ },
+ {
+  "id": "t0372",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0372.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\041.Kissin.-.Chopin.Recital.flac"
+ },
+ {
+  "id": "t0373",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0373.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\041.Kissin.-.Chopin.Recital.flac"
+ },
+ {
+  "id": "t0374",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0374.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\042.Rubinstein.-.Schumann.Grieg.Piano.Concertos.flac"
+ },
+ {
+  "id": "t0375",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0375.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\042.Rubinstein.-.Schumann.Grieg.Piano.Concertos.flac"
+ },
+ {
+  "id": "t0376",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0376.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\042.Rubinstein.-.Schumann.Grieg.Piano.Concertos.flac"
+ },
+ {
+  "id": "t0377",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0377.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\042.Rubinstein.-.Schumann.Grieg.Piano.Concertos.flac"
+ },
+ {
+  "id": "t0378",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0378.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\042.Rubinstein.-.Schumann.Grieg.Piano.Concertos.flac"
+ },
+ {
+  "id": "t0379",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0379.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\042.Rubinstein.-.Schumann.Grieg.Piano.Concertos.flac"
+ },
+ {
+  "id": "t0380",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0380.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\042.Rubinstein.-.Schumann.Grieg.Piano.Concertos.flac"
+ },
+ {
+  "id": "t0381",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0381.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\042.Rubinstein.-.Schumann.Grieg.Piano.Concertos.flac"
+ },
+ {
+  "id": "t0382",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0382.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\043.Nakamichi.-.Schumann.Carnaval.Kinderszenen.flac"
+ },
+ {
+  "id": "t0383",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0383.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\043.Nakamichi.-.Schumann.Carnaval.Kinderszenen.flac"
+ },
+ {
+  "id": "t0384",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0384.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\043.Nakamichi.-.Schumann.Carnaval.Kinderszenen.flac"
+ },
+ {
+  "id": "t0385",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0385.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\043.Nakamichi.-.Schumann.Carnaval.Kinderszenen.flac"
+ },
+ {
+  "id": "t0386",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0386.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\043.Nakamichi.-.Schumann.Carnaval.Kinderszenen.flac"
+ },
+ {
+  "id": "t0387",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0387.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\043.Nakamichi.-.Schumann.Carnaval.Kinderszenen.flac"
+ },
+ {
+  "id": "t0388",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0388.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\046.Richter.-.Sviatoslav.Richter.plays.Liszt,.Chopin,.Brahms.flac"
+ },
+ {
+  "id": "t0389",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0389.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\046.Richter.-.Sviatoslav.Richter.plays.Liszt,.Chopin,.Brahms.flac"
+ },
+ {
+  "id": "t0390",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0390.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\046.Richter.-.Sviatoslav.Richter.plays.Liszt,.Chopin,.Brahms.flac"
+ },
+ {
+  "id": "t0391",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0391.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\046.Richter.-.Sviatoslav.Richter.plays.Liszt,.Chopin,.Brahms.flac"
+ },
+ {
+  "id": "t0392",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0392.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\046.Richter.-.Sviatoslav.Richter.plays.Liszt,.Chopin,.Brahms.flac"
+ },
+ {
+  "id": "t0393",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0393.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\046.Richter.-.Sviatoslav.Richter.plays.Liszt,.Chopin,.Brahms.flac"
+ },
+ {
+  "id": "t0394",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0394.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\046.Richter.-.Sviatoslav.Richter.plays.Liszt,.Chopin,.Brahms.flac"
+ },
+ {
+  "id": "t0395",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0395.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\046.Richter.-.Sviatoslav.Richter.plays.Liszt,.Chopin,.Brahms.flac"
+ },
+ {
+  "id": "t0396",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0396.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\051.Maazel.-.Strauss.Concert.1996.flac"
+ },
+ {
+  "id": "t0397",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0397.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\051.Maazel.-.Strauss.Concert.1996.flac"
+ },
+ {
+  "id": "t0398",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0398.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\051.Maazel.-.Strauss.Concert.1996.flac"
+ },
+ {
+  "id": "t0399",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0399.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\051.Maazel.-.Strauss.Concert.1996.flac"
+ },
+ {
+  "id": "t0400",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0400.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\051.Maazel.-.Strauss.Concert.1996.flac"
+ },
+ {
+  "id": "t0401",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0401.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\051.Maazel.-.Strauss.Concert.1996.flac"
+ },
+ {
+  "id": "t0402",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0402.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\051.Maazel.-.Strauss.Concert.1996.flac"
+ },
+ {
+  "id": "t0403",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0403.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\052.Wand.-.Brahms.Symphonies.Nos.1.&.3.flac"
+ },
+ {
+  "id": "t0404",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0404.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\052.Wand.-.Brahms.Symphonies.Nos.1.&.3.flac"
+ },
+ {
+  "id": "t0405",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0405.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\052.Wand.-.Brahms.Symphonies.Nos.1.&.3.flac"
+ },
+ {
+  "id": "t0406",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0406.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\052.Wand.-.Brahms.Symphonies.Nos.1.&.3.flac"
+ },
+ {
+  "id": "t0407",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0407.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\052.Wand.-.Brahms.Symphonies.Nos.1.&.3.flac"
+ },
+ {
+  "id": "t0408",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0408.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\052.Wand.-.Brahms.Symphonies.Nos.1.&.3.flac"
+ },
+ {
+  "id": "t0409",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0409.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\052.Wand.-.Brahms.Symphonies.Nos.1.&.3.flac"
+ },
+ {
+  "id": "t0410",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0410.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\052.Wand.-.Brahms.Symphonies.Nos.1.&.3.flac"
+ },
+ {
+  "id": "t0411",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0411.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\053.Wand.-.Brahms.Symphonies.Nos.2.&.4.flac"
+ },
+ {
+  "id": "t0412",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0412.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\053.Wand.-.Brahms.Symphonies.Nos.2.&.4.flac"
+ },
+ {
+  "id": "t0413",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0413.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\053.Wand.-.Brahms.Symphonies.Nos.2.&.4.flac"
+ },
+ {
+  "id": "t0414",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0414.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\053.Wand.-.Brahms.Symphonies.Nos.2.&.4.flac"
+ },
+ {
+  "id": "t0415",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0415.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\053.Wand.-.Brahms.Symphonies.Nos.2.&.4.flac"
+ },
+ {
+  "id": "t0416",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0416.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\053.Wand.-.Brahms.Symphonies.Nos.2.&.4.flac"
+ },
+ {
+  "id": "t0417",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0417.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\053.Wand.-.Brahms.Symphonies.Nos.2.&.4.flac"
+ },
+ {
+  "id": "t0418",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0418.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\053.Wand.-.Brahms.Symphonies.Nos.2.&.4.flac"
+ },
+ {
+  "id": "t0419",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0419.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\055.Yo-Yo.Ma.&.Ax.-.Brahms.Cello.Sonatas.flac"
+ },
+ {
+  "id": "t0420",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0420.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\055.Yo-Yo.Ma.&.Ax.-.Brahms.Cello.Sonatas.flac"
+ },
+ {
+  "id": "t0421",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0421.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\055.Yo-Yo.Ma.&.Ax.-.Brahms.Cello.Sonatas.flac"
+ },
+ {
+  "id": "t0422",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0422.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\055.Yo-Yo.Ma.&.Ax.-.Brahms.Cello.Sonatas.flac"
+ },
+ {
+  "id": "t0423",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0423.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\055.Yo-Yo.Ma.&.Ax.-.Brahms.Cello.Sonatas.flac"
+ },
+ {
+  "id": "t0424",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0424.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\056.Rubinstein.-.The.Brahms.I.love.flac"
+ },
+ {
+  "id": "t0425",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0425.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\056.Rubinstein.-.The.Brahms.I.love.flac"
+ },
+ {
+  "id": "t0426",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0426.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\056.Rubinstein.-.The.Brahms.I.love.flac"
+ },
+ {
+  "id": "t0427",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0427.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\056.Rubinstein.-.The.Brahms.I.love.flac"
+ },
+ {
+  "id": "t0428",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0428.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\056.Rubinstein.-.The.Brahms.I.love.flac"
+ },
+ {
+  "id": "t0429",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0429.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\058.Karajan.-.Bizet.Carmen.(Highlights).flac"
+ },
+ {
+  "id": "t0430",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0430.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\058.Karajan.-.Bizet.Carmen.(Highlights).flac"
+ },
+ {
+  "id": "t0431",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0431.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\058.Karajan.-.Bizet.Carmen.(Highlights).flac"
+ },
+ {
+  "id": "t0432",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0432.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\058.Karajan.-.Bizet.Carmen.(Highlights).flac"
+ },
+ {
+  "id": "t0433",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0433.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\058.Karajan.-.Bizet.Carmen.(Highlights).flac"
+ },
+ {
+  "id": "t0434",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0434.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\058.Karajan.-.Bizet.Carmen.(Highlights).flac"
+ },
+ {
+  "id": "t0435",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0435.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\058.Karajan.-.Bizet.Carmen.(Highlights).flac"
+ },
+ {
+  "id": "t0436",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0436.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\058.Karajan.-.Bizet.Carmen.(Highlights).flac"
+ },
+ {
+  "id": "t0437",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0437.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\059.Temirkanov.-.Tchaikovsky.Symphony.No.5.1812.Overture.flac"
+ },
+ {
+  "id": "t0438",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0438.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\059.Temirkanov.-.Tchaikovsky.Symphony.No.5.1812.Overture.flac"
+ },
+ {
+  "id": "t0439",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0439.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\059.Temirkanov.-.Tchaikovsky.Symphony.No.5.1812.Overture.flac"
+ },
+ {
+  "id": "t0440",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0440.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\059.Temirkanov.-.Tchaikovsky.Symphony.No.5.1812.Overture.flac"
+ },
+ {
+  "id": "t0441",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0441.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\059.Temirkanov.-.Tchaikovsky.Symphony.No.5.1812.Overture.flac"
+ },
+ {
+  "id": "t0442",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0442.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\059.Temirkanov.-.Tchaikovsky.Symphony.No.5.1812.Overture.flac"
+ },
+ {
+  "id": "t0443",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0443.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\059.Temirkanov.-.Tchaikovsky.Symphony.No.5.1812.Overture.flac"
+ },
+ {
+  "id": "t0444",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0444.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\060.Temirkanov.-.Tchaikovsky.Symphony.Nos.6.'Pathetique'.flac"
+ },
+ {
+  "id": "t0445",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0445.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\060.Temirkanov.-.Tchaikovsky.Symphony.Nos.6.'Pathetique'.flac"
+ },
+ {
+  "id": "t0446",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0446.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\060.Temirkanov.-.Tchaikovsky.Symphony.Nos.6.'Pathetique'.flac"
+ },
+ {
+  "id": "t0447",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0447.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\060.Temirkanov.-.Tchaikovsky.Symphony.Nos.6.'Pathetique'.flac"
+ },
+ {
+  "id": "t0448",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0448.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\061.Rubinstein.-.Tchaikovsky.Piano.Concerto.No.1.&.etc.flac"
+ },
+ {
+  "id": "t0449",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0449.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\061.Rubinstein.-.Tchaikovsky.Piano.Concerto.No.1.&.etc.flac"
+ },
+ {
+  "id": "t0450",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0450.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\061.Rubinstein.-.Tchaikovsky.Piano.Concerto.No.1.&.etc.flac"
+ },
+ {
+  "id": "t0451",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0451.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\061.Rubinstein.-.Tchaikovsky.Piano.Concerto.No.1.&.etc.flac"
+ },
+ {
+  "id": "t0452",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0452.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\061.Rubinstein.-.Tchaikovsky.Piano.Concerto.No.1.&.etc.flac"
+ },
+ {
+  "id": "t0453",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0453.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\061.Rubinstein.-.Tchaikovsky.Piano.Concerto.No.1.&.etc.flac"
+ },
+ {
+  "id": "t0454",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0454.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\061.Rubinstein.-.Tchaikovsky.Piano.Concerto.No.1.&.etc.flac"
+ },
+ {
+  "id": "t0455",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0455.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\062.Starker.-.Dvorak.Schumann.Cello.Concertos.flac"
+ },
+ {
+  "id": "t0456",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0456.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\062.Starker.-.Dvorak.Schumann.Cello.Concertos.flac"
+ },
+ {
+  "id": "t0457",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0457.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\062.Starker.-.Dvorak.Schumann.Cello.Concertos.flac"
+ },
+ {
+  "id": "t0458",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0458.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\062.Starker.-.Dvorak.Schumann.Cello.Concertos.flac"
+ },
+ {
+  "id": "t0459",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0459.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\062.Starker.-.Dvorak.Schumann.Cello.Concertos.flac"
+ },
+ {
+  "id": "t0460",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0460.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\063.Ozawa.-.Faure.Requiem.&.etc.flac"
+ },
+ {
+  "id": "t0461",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0461.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\063.Ozawa.-.Faure.Requiem.&.etc.flac"
+ },
+ {
+  "id": "t0462",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0462.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\063.Ozawa.-.Faure.Requiem.&.etc.flac"
+ },
+ {
+  "id": "t0463",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0463.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\063.Ozawa.-.Faure.Requiem.&.etc.flac"
+ },
+ {
+  "id": "t0464",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0464.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\063.Ozawa.-.Faure.Requiem.&.etc.flac"
+ },
+ {
+  "id": "t0465",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0465.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\063.Ozawa.-.Faure.Requiem.&.etc.flac"
+ },
+ {
+  "id": "t0466",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0466.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\066.Maazel.-.Richard.Strauss.Also.sprach.Zarathustra.&.Others.flac"
+ },
+ {
+  "id": "t0467",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0467.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\066.Maazel.-.Richard.Strauss.Also.sprach.Zarathustra.&.Others.flac"
+ },
+ {
+  "id": "t0468",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0468.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\066.Maazel.-.Richard.Strauss.Also.sprach.Zarathustra.&.Others.flac"
+ },
+ {
+  "id": "t0469",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0469.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\066.Maazel.-.Richard.Strauss.Also.sprach.Zarathustra.&.Others.flac"
+ },
+ {
+  "id": "t0470",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0470.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\066.Maazel.-.Richard.Strauss.Also.sprach.Zarathustra.&.Others.flac"
+ },
+ {
+  "id": "t0471",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0471.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\066.Maazel.-.Richard.Strauss.Also.sprach.Zarathustra.&.Others.flac"
+ },
+ {
+  "id": "t0472",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0472.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\067.Davis.-.Sibelius.Symphony.No.2.&.etc.flac"
+ },
+ {
+  "id": "t0473",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0473.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\067.Davis.-.Sibelius.Symphony.No.2.&.etc.flac"
+ },
+ {
+  "id": "t0474",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0474.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\067.Davis.-.Sibelius.Symphony.No.2.&.etc.flac"
+ },
+ {
+  "id": "t0475",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0475.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\067.Davis.-.Sibelius.Symphony.No.2.&.etc.flac"
+ },
+ {
+  "id": "t0476",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0476.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\067.Davis.-.Sibelius.Symphony.No.2.&.etc.flac"
+ },
+ {
+  "id": "t0477",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0477.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\067.Davis.-.Sibelius.Symphony.No.2.&.etc.flac"
+ },
+ {
+  "id": "t0478",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0478.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\067.Davis.-.Sibelius.Symphony.No.2.&.etc.flac"
+ },
+ {
+  "id": "t0479",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0479.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\069.Larrocha.-.Granados.Goyescas.flac"
+ },
+ {
+  "id": "t0480",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0480.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\069.Larrocha.-.Granados.Goyescas.flac"
+ },
+ {
+  "id": "t0481",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0481.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\069.Larrocha.-.Granados.Goyescas.flac"
+ },
+ {
+  "id": "t0482",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0482.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\069.Larrocha.-.Granados.Goyescas.flac"
+ },
+ {
+  "id": "t0483",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0483.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\069.Larrocha.-.Granados.Goyescas.flac"
+ },
+ {
+  "id": "t0484",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0484.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\069.Larrocha.-.Granados.Goyescas.flac"
+ },
+ {
+  "id": "t0485",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0485.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\070.Horowitz.-.Rachmaninoff.Piano.Concerto.No.3.&.Piano.Sonata.No.2.flac"
+ },
+ {
+  "id": "t0486",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0486.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\070.Horowitz.-.Rachmaninoff.Piano.Concerto.No.3.&.Piano.Sonata.No.2.flac"
+ },
+ {
+  "id": "t0487",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0487.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\070.Horowitz.-.Rachmaninoff.Piano.Concerto.No.3.&.Piano.Sonata.No.2.flac"
+ },
+ {
+  "id": "t0488",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0488.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\070.Horowitz.-.Rachmaninoff.Piano.Concerto.No.3.&.Piano.Sonata.No.2.flac"
+ },
+ {
+  "id": "t0489",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0489.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\070.Horowitz.-.Rachmaninoff.Piano.Concerto.No.3.&.Piano.Sonata.No.2.flac"
+ },
+ {
+  "id": "t0490",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0490.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\070.Horowitz.-.Rachmaninoff.Piano.Concerto.No.3.&.Piano.Sonata.No.2.flac"
+ },
+ {
+  "id": "t0491",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0491.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\070.Horowitz.-.Rachmaninoff.Piano.Concerto.No.3.&.Piano.Sonata.No.2.flac"
+ },
+ {
+  "id": "t0492",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0492.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\071.Weissenberg.-.Rachmaninoff.Complete.Preludes.flac"
+ },
+ {
+  "id": "t0493",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0493.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\071.Weissenberg.-.Rachmaninoff.Complete.Preludes.flac"
+ },
+ {
+  "id": "t0494",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0494.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\071.Weissenberg.-.Rachmaninoff.Complete.Preludes.flac"
+ },
+ {
+  "id": "t0495",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0495.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\071.Weissenberg.-.Rachmaninoff.Complete.Preludes.flac"
+ },
+ {
+  "id": "t0496",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0496.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\071.Weissenberg.-.Rachmaninoff.Complete.Preludes.flac"
+ },
+ {
+  "id": "t0497",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0497.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\071.Weissenberg.-.Rachmaninoff.Complete.Preludes.flac"
+ },
+ {
+  "id": "t0498",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0498.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\071.Weissenberg.-.Rachmaninoff.Complete.Preludes.flac"
+ },
+ {
+  "id": "t0499",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0499.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\071.Weissenberg.-.Rachmaninoff.Complete.Preludes.flac"
+ },
+ {
+  "id": "t0500",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0500.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\084.Galway.-.The.Greatest.Hits.flac"
+ },
+ {
+  "id": "t0501",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0501.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\084.Galway.-.The.Greatest.Hits.flac"
+ },
+ {
+  "id": "t0502",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0502.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\084.Galway.-.The.Greatest.Hits.flac"
+ },
+ {
+  "id": "t0503",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0503.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\084.Galway.-.The.Greatest.Hits.flac"
+ },
+ {
+  "id": "t0504",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0504.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\084.Galway.-.The.Greatest.Hits.flac"
+ },
+ {
+  "id": "t0505",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0505.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\084.Galway.-.The.Greatest.Hits.flac"
+ },
+ {
+  "id": "t0506",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0506.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\084.Galway.-.The.Greatest.Hits.flac"
+ },
+ {
+  "id": "t0507",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0507.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\087.Harnoy.-.Salut.D'Amour.Romantic.Cello.Melodies.flac"
+ },
+ {
+  "id": "t0508",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0508.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\087.Harnoy.-.Salut.D'Amour.Romantic.Cello.Melodies.flac"
+ },
+ {
+  "id": "t0509",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0509.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\087.Harnoy.-.Salut.D'Amour.Romantic.Cello.Melodies.flac"
+ },
+ {
+  "id": "t0510",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0510.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\087.Harnoy.-.Salut.D'Amour.Romantic.Cello.Melodies.flac"
+ },
+ {
+  "id": "t0511",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0511.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\087.Harnoy.-.Salut.D'Amour.Romantic.Cello.Melodies.flac"
+ },
+ {
+  "id": "t0512",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0512.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\087.Harnoy.-.Salut.D'Amour.Romantic.Cello.Melodies.flac"
+ },
+ {
+  "id": "t0513",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0513.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\087.Harnoy.-.Salut.D'Amour.Romantic.Cello.Melodies.flac"
+ },
+ {
+  "id": "t0514",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0514.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\087.Harnoy.-.Salut.D'Amour.Romantic.Cello.Melodies.flac"
+ },
+ {
+  "id": "t0515",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0515.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\088.Hautzig.-.A.Maiden's.Prayer.The.world's.favorite.piano.pieces.flac"
+ },
+ {
+  "id": "t0516",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0516.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\088.Hautzig.-.A.Maiden's.Prayer.The.world's.favorite.piano.pieces.flac"
+ },
+ {
+  "id": "t0517",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0517.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\088.Hautzig.-.A.Maiden's.Prayer.The.world's.favorite.piano.pieces.flac"
+ },
+ {
+  "id": "t0518",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0518.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\088.Hautzig.-.A.Maiden's.Prayer.The.world's.favorite.piano.pieces.flac"
+ },
+ {
+  "id": "t0519",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0519.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\088.Hautzig.-.A.Maiden's.Prayer.The.world's.favorite.piano.pieces.flac"
+ },
+ {
+  "id": "t0520",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0520.m4a",
+  "repo": "timegem-romantic-3",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\088.Hautzig.-.A.Maiden's.Prayer.The.world's.favorite.piano.pieces.flac"
+ },
+ {
+  "id": "t0521",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0521.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\089.Stoltzman.-.Romantic.Clarinet.flac"
+ },
+ {
+  "id": "t0522",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0522.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\089.Stoltzman.-.Romantic.Clarinet.flac"
+ },
+ {
+  "id": "t0523",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0523.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\089.Stoltzman.-.Romantic.Clarinet.flac"
+ },
+ {
+  "id": "t0524",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0524.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\089.Stoltzman.-.Romantic.Clarinet.flac"
+ },
+ {
+  "id": "t0525",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0525.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\089.Stoltzman.-.Romantic.Clarinet.flac"
+ },
+ {
+  "id": "t0526",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0526.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\093.Fiedler.-.In.a.Persian.Market.&.Sabre.Dance.flac"
+ },
+ {
+  "id": "t0527",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0527.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\093.Fiedler.-.In.a.Persian.Market.&.Sabre.Dance.flac"
+ },
+ {
+  "id": "t0528",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0528.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\093.Fiedler.-.In.a.Persian.Market.&.Sabre.Dance.flac"
+ },
+ {
+  "id": "t0529",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0529.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\093.Fiedler.-.In.a.Persian.Market.&.Sabre.Dance.flac"
+ },
+ {
+  "id": "t0530",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0530.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\093.Fiedler.-.In.a.Persian.Market.&.Sabre.Dance.flac"
+ },
+ {
+  "id": "t0531",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0531.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\093.Fiedler.-.In.a.Persian.Market.&.Sabre.Dance.flac"
+ },
+ {
+  "id": "t0532",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0532.m4a",
+  "repo": "timegem-romantic-4",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\093.Fiedler.-.In.a.Persian.Market.&.Sabre.Dance.flac"
+ },
+ {
+  "id": "t0533",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0533.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\094.Slatkin.-.Classic.Marches.flac"
+ },
+ {
+  "id": "t0534",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0534.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\094.Slatkin.-.Classic.Marches.flac"
+ },
+ {
+  "id": "t0535",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0535.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\094.Slatkin.-.Classic.Marches.flac"
+ },
+ {
+  "id": "t0536",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0536.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\094.Slatkin.-.Classic.Marches.flac"
+ },
+ {
+  "id": "t0537",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0537.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\094.Slatkin.-.Classic.Marches.flac"
+ },
+ {
+  "id": "t0538",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0538.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\097.Wiener.Sangerknaben.-.An.der.schonen,.blauen.Donau.flac"
+ },
+ {
+  "id": "t0539",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0539.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\097.Wiener.Sangerknaben.-.An.der.schonen,.blauen.Donau.flac"
+ },
+ {
+  "id": "t0540",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0540.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\097.Wiener.Sangerknaben.-.An.der.schonen,.blauen.Donau.flac"
+ },
+ {
+  "id": "t0541",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0541.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\097.Wiener.Sangerknaben.-.An.der.schonen,.blauen.Donau.flac"
+ },
+ {
+  "id": "t0542",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0542.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\097.Wiener.Sangerknaben.-.An.der.schonen,.blauen.Donau.flac"
+ },
+ {
+  "id": "t0543",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0543.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\097.Wiener.Sangerknaben.-.An.der.schonen,.blauen.Donau.flac"
+ },
+ {
+  "id": "t0544",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0544.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\097.Wiener.Sangerknaben.-.An.der.schonen,.blauen.Donau.flac"
+ },
+ {
+  "id": "t0545",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0545.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\098.Robert.Shaw.Chorale.-.The.World's.Favorite.Songs.flac"
+ },
+ {
+  "id": "t0546",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0546.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\098.Robert.Shaw.Chorale.-.The.World's.Favorite.Songs.flac"
+ },
+ {
+  "id": "t0547",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0547.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\098.Robert.Shaw.Chorale.-.The.World's.Favorite.Songs.flac"
+ },
+ {
+  "id": "t0548",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0548.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\098.Robert.Shaw.Chorale.-.The.World's.Favorite.Songs.flac"
+ },
+ {
+  "id": "t0549",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0549.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\098.Robert.Shaw.Chorale.-.The.World's.Favorite.Songs.flac"
+ },
+ {
+  "id": "t0550",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0550.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\098.Robert.Shaw.Chorale.-.The.World's.Favorite.Songs.flac"
+ },
+ {
+  "id": "t0551",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0551.m4a",
+  "repo": "timegem-romantic",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\098.Robert.Shaw.Chorale.-.The.World's.Favorite.Songs.flac"
+ },
+ {
+  "id": "t0552",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0552.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\099.Domingo.-.Famous.Opera.Arias.flac"
+ },
+ {
+  "id": "t0553",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0553.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\099.Domingo.-.Famous.Opera.Arias.flac"
+ },
+ {
+  "id": "t0554",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0554.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\099.Domingo.-.Famous.Opera.Arias.flac"
+ },
+ {
+  "id": "t0555",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0555.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\099.Domingo.-.Famous.Opera.Arias.flac"
+ },
+ {
+  "id": "t0556",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0556.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\099.Domingo.-.Famous.Opera.Arias.flac"
+ },
+ {
+  "id": "t0557",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0557.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\099.Domingo.-.Famous.Opera.Arias.flac"
+ },
+ {
+  "id": "t0558",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0558.m4a",
+  "repo": "timegem-romantic-2",
+  "src": "D:\\音乐修养大全\\浪漫主义时期\\099.Domingo.-.Famous.Opera.Arias.flac"
+ },
+ {
+  "id": "t0559",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0559.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\002.Paillard.-.Vivaldi.The.Four.Seasons.flac"
+ },
+ {
+  "id": "t0560",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0560.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\002.Paillard.-.Vivaldi.The.Four.Seasons.flac"
+ },
+ {
+  "id": "t0561",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0561.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\002.Paillard.-.Vivaldi.The.Four.Seasons.flac"
+ },
+ {
+  "id": "t0562",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0562.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\002.Paillard.-.Vivaldi.The.Four.Seasons.flac"
+ },
+ {
+  "id": "t0563",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0563.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\002.Paillard.-.Vivaldi.The.Four.Seasons.flac"
+ },
+ {
+  "id": "t0564",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0564.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\004.Kuijken.-.J.S.Bach.Brandenburg.Concertos.flac"
+ },
+ {
+  "id": "t0565",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0565.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\004.Kuijken.-.J.S.Bach.Brandenburg.Concertos.flac"
+ },
+ {
+  "id": "t0566",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0566.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\004.Kuijken.-.J.S.Bach.Brandenburg.Concertos.flac"
+ },
+ {
+  "id": "t0567",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0567.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\004.Kuijken.-.J.S.Bach.Brandenburg.Concertos.flac"
+ },
+ {
+  "id": "t0568",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0568.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\004.Kuijken.-.J.S.Bach.Brandenburg.Concertos.flac"
+ },
+ {
+  "id": "t0569",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0569.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\004.Kuijken.-.J.S.Bach.Brandenburg.Concertos.flac"
+ },
+ {
+  "id": "t0570",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0570.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\004.Kuijken.-.J.S.Bach.Brandenburg.Concertos.flac"
+ },
+ {
+  "id": "t0571",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0571.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\012.Heifetz.-.Mozart.Violin.Concertos.No.4.&.No.5.sinfonia.concertante.flac"
+ },
+ {
+  "id": "t0572",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0572.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\012.Heifetz.-.Mozart.Violin.Concertos.No.4.&.No.5.sinfonia.concertante.flac"
+ },
+ {
+  "id": "t0573",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0573.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\012.Heifetz.-.Mozart.Violin.Concertos.No.4.&.No.5.sinfonia.concertante.flac"
+ },
+ {
+  "id": "t0574",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0574.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\012.Heifetz.-.Mozart.Violin.Concertos.No.4.&.No.5.sinfonia.concertante.flac"
+ },
+ {
+  "id": "t0575",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0575.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\012.Heifetz.-.Mozart.Violin.Concertos.No.4.&.No.5.sinfonia.concertante.flac"
+ },
+ {
+  "id": "t0576",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0576.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\012.Heifetz.-.Mozart.Violin.Concertos.No.4.&.No.5.sinfonia.concertante.flac"
+ },
+ {
+  "id": "t0577",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0577.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\012.Heifetz.-.Mozart.Violin.Concertos.No.4.&.No.5.sinfonia.concertante.flac"
+ },
+ {
+  "id": "t0578",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0578.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\021.Heifetz.-.Beethoven.Brahms.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0579",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0579.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\021.Heifetz.-.Beethoven.Brahms.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0580",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0580.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\021.Heifetz.-.Beethoven.Brahms.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0581",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0581.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\021.Heifetz.-.Beethoven.Brahms.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0582",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0582.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\021.Heifetz.-.Beethoven.Brahms.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0583",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0583.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\021.Heifetz.-.Beethoven.Brahms.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0584",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0584.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\021.Heifetz.-.Beethoven.Brahms.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0585",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0585.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\021.Heifetz.-.Beethoven.Brahms.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0586",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0586.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\022.Szeryng.&.Rubinstein.-.Beethoven.Violin.Sonatas.Nos.5.8.9.flac"
+ },
+ {
+  "id": "t0587",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0587.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\022.Szeryng.&.Rubinstein.-.Beethoven.Violin.Sonatas.Nos.5.8.9.flac"
+ },
+ {
+  "id": "t0588",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0588.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\022.Szeryng.&.Rubinstein.-.Beethoven.Violin.Sonatas.Nos.5.8.9.flac"
+ },
+ {
+  "id": "t0589",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0589.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\022.Szeryng.&.Rubinstein.-.Beethoven.Violin.Sonatas.Nos.5.8.9.flac"
+ },
+ {
+  "id": "t0590",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0590.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\022.Szeryng.&.Rubinstein.-.Beethoven.Violin.Sonatas.Nos.5.8.9.flac"
+ },
+ {
+  "id": "t0591",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0591.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\022.Szeryng.&.Rubinstein.-.Beethoven.Violin.Sonatas.Nos.5.8.9.flac"
+ },
+ {
+  "id": "t0592",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0592.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\029.Heifetz.-.Tchaikovsky.Mendelssohn.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0593",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0593.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\029.Heifetz.-.Tchaikovsky.Mendelssohn.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0594",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0594.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\029.Heifetz.-.Tchaikovsky.Mendelssohn.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0595",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0595.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\029.Heifetz.-.Tchaikovsky.Mendelssohn.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0596",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0596.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\029.Heifetz.-.Tchaikovsky.Mendelssohn.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0597",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0597.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\029.Heifetz.-.Tchaikovsky.Mendelssohn.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0598",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0598.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\054.Szeryng.&.Rubinstein.-.Brahms.The.Complete.Violin.Sonatas.flac"
+ },
+ {
+  "id": "t0599",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0599.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\054.Szeryng.&.Rubinstein.-.Brahms.The.Complete.Violin.Sonatas.flac"
+ },
+ {
+  "id": "t0600",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0600.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\054.Szeryng.&.Rubinstein.-.Brahms.The.Complete.Violin.Sonatas.flac"
+ },
+ {
+  "id": "t0601",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0601.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\054.Szeryng.&.Rubinstein.-.Brahms.The.Complete.Violin.Sonatas.flac"
+ },
+ {
+  "id": "t0602",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0602.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\054.Szeryng.&.Rubinstein.-.Brahms.The.Complete.Violin.Sonatas.flac"
+ },
+ {
+  "id": "t0603",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0603.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\054.Szeryng.&.Rubinstein.-.Brahms.The.Complete.Violin.Sonatas.flac"
+ },
+ {
+  "id": "t0604",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0604.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\054.Szeryng.&.Rubinstein.-.Brahms.The.Complete.Violin.Sonatas.flac"
+ },
+ {
+  "id": "t0605",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0605.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\057.Heifetz.-.Bruch.Violin.Concerto.No.1.&.Scottish.Fantasy.flac"
+ },
+ {
+  "id": "t0606",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0606.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\057.Heifetz.-.Bruch.Violin.Concerto.No.1.&.Scottish.Fantasy.flac"
+ },
+ {
+  "id": "t0607",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0607.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\057.Heifetz.-.Bruch.Violin.Concerto.No.1.&.Scottish.Fantasy.flac"
+ },
+ {
+  "id": "t0608",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0608.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\057.Heifetz.-.Bruch.Violin.Concerto.No.1.&.Scottish.Fantasy.flac"
+ },
+ {
+  "id": "t0609",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0609.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\057.Heifetz.-.Bruch.Violin.Concerto.No.1.&.Scottish.Fantasy.flac"
+ },
+ {
+  "id": "t0610",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0610.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\057.Heifetz.-.Bruch.Violin.Concerto.No.1.&.Scottish.Fantasy.flac"
+ },
+ {
+  "id": "t0611",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0611.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\057.Heifetz.-.Bruch.Violin.Concerto.No.1.&.Scottish.Fantasy.flac"
+ },
+ {
+  "id": "t0612",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0612.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\068.Heifetz.-.Sibelius,.Prokofiev,.Glazunov.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0613",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0613.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\068.Heifetz.-.Sibelius,.Prokofiev,.Glazunov.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0614",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0614.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\068.Heifetz.-.Sibelius,.Prokofiev,.Glazunov.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0615",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0615.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\068.Heifetz.-.Sibelius,.Prokofiev,.Glazunov.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0616",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0616.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\068.Heifetz.-.Sibelius,.Prokofiev,.Glazunov.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0617",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0617.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\068.Heifetz.-.Sibelius,.Prokofiev,.Glazunov.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0618",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0618.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\068.Heifetz.-.Sibelius,.Prokofiev,.Glazunov.Violin.Concertos.flac"
+ },
+ {
+  "id": "t0619",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0619.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\085.Heifetz.-.Zigeunerweisen.flac"
+ },
+ {
+  "id": "t0620",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0620.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\085.Heifetz.-.Zigeunerweisen.flac"
+ },
+ {
+  "id": "t0621",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0621.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\085.Heifetz.-.Zigeunerweisen.flac"
+ },
+ {
+  "id": "t0622",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0622.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\085.Heifetz.-.Zigeunerweisen.flac"
+ },
+ {
+  "id": "t0623",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0623.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\085.Heifetz.-.Zigeunerweisen.flac"
+ },
+ {
+  "id": "t0624",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0624.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\085.Heifetz.-.Zigeunerweisen.flac"
+ },
+ {
+  "id": "t0625",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0625.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\086.Heifetz.-.Encores.flac"
+ },
+ {
+  "id": "t0626",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0626.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\086.Heifetz.-.Encores.flac"
+ },
+ {
+  "id": "t0627",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0627.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\086.Heifetz.-.Encores.flac"
+ },
+ {
+  "id": "t0628",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0628.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\086.Heifetz.-.Encores.flac"
+ },
+ {
+  "id": "t0629",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0629.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\086.Heifetz.-.Encores.flac"
+ },
+ {
+  "id": "t0630",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0630.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\086.Heifetz.-.Encores.flac"
+ },
+ {
+  "id": "t0631",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0631.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\086.Heifetz.-.Encores.flac"
+ },
+ {
+  "id": "t0632",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0632.m4a",
+  "repo": "timegem-violin",
+  "src": "D:\\音乐修养大全\\小提琴必听曲目\\086.Heifetz.-.Encores.flac"
+ },
+ {
+  "id": "t0633",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0633.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\047.Galway.&.Argerich.-.Frank.&.Prokofiev.Sonatas.for.Flute.and.Piano.flac"
+ },
+ {
+  "id": "t0634",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0634.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\047.Galway.&.Argerich.-.Frank.&.Prokofiev.Sonatas.for.Flute.and.Piano.flac"
+ },
+ {
+  "id": "t0635",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0635.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\047.Galway.&.Argerich.-.Frank.&.Prokofiev.Sonatas.for.Flute.and.Piano.flac"
+ },
+ {
+  "id": "t0636",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0636.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\047.Galway.&.Argerich.-.Frank.&.Prokofiev.Sonatas.for.Flute.and.Piano.flac"
+ },
+ {
+  "id": "t0637",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0637.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\064.Davis.-.Mahler.Symphony.No.4.flac"
+ },
+ {
+  "id": "t0638",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0638.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\064.Davis.-.Mahler.Symphony.No.4.flac"
+ },
+ {
+  "id": "t0639",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0639.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\064.Davis.-.Mahler.Symphony.No.4.flac"
+ },
+ {
+  "id": "t0640",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0640.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\064.Davis.-.Mahler.Symphony.No.4.flac"
+ },
+ {
+  "id": "t0641",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0641.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\064.Davis.-.Mahler.Symphony.No.4.flac"
+ },
+ {
+  "id": "t0642",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0642.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\065.Munch.-.Debussy.La.Mer].专辑.(FLAC).flac"
+ },
+ {
+  "id": "t0643",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0643.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\065.Munch.-.Debussy.La.Mer].专辑.(FLAC).flac"
+ },
+ {
+  "id": "t0644",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0644.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\065.Munch.-.Debussy.La.Mer].专辑.(FLAC).flac"
+ },
+ {
+  "id": "t0645",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0645.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\065.Munch.-.Debussy.La.Mer].专辑.(FLAC).flac"
+ },
+ {
+  "id": "t0646",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0646.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\065.Munch.-.Debussy.La.Mer].专辑.(FLAC).flac"
+ },
+ {
+  "id": "t0647",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0647.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\065.Munch.-.Debussy.La.Mer].专辑.(FLAC).flac"
+ },
+ {
+  "id": "t0648",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0648.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\072.Slatkin.-.Holst.The.Planets.&.Vaughan.Williams.Fantasias.flac"
+ },
+ {
+  "id": "t0649",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0649.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\072.Slatkin.-.Holst.The.Planets.&.Vaughan.Williams.Fantasias.flac"
+ },
+ {
+  "id": "t0650",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0650.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\072.Slatkin.-.Holst.The.Planets.&.Vaughan.Williams.Fantasias.flac"
+ },
+ {
+  "id": "t0651",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0651.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\072.Slatkin.-.Holst.The.Planets.&.Vaughan.Williams.Fantasias.flac"
+ },
+ {
+  "id": "t0652",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0652.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\072.Slatkin.-.Holst.The.Planets.&.Vaughan.Williams.Fantasias.flac"
+ },
+ {
+  "id": "t0653",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0653.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\072.Slatkin.-.Holst.The.Planets.&.Vaughan.Williams.Fantasias.flac"
+ },
+ {
+  "id": "t0654",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0654.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\072.Slatkin.-.Holst.The.Planets.&.Vaughan.Williams.Fantasias.flac"
+ },
+ {
+  "id": "t0655",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0655.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\072.Slatkin.-.Holst.The.Planets.&.Vaughan.Williams.Fantasias.flac"
+ },
+ {
+  "id": "t0656",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0656.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\073.Maazel.-.LORIN.MAAZEL.conducts.RAVEL.flac"
+ },
+ {
+  "id": "t0657",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0657.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\073.Maazel.-.LORIN.MAAZEL.conducts.RAVEL.flac"
+ },
+ {
+  "id": "t0658",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0658.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\073.Maazel.-.LORIN.MAAZEL.conducts.RAVEL.flac"
+ },
+ {
+  "id": "t0659",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0659.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\073.Maazel.-.LORIN.MAAZEL.conducts.RAVEL.flac"
+ },
+ {
+  "id": "t0660",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0660.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\073.Maazel.-.LORIN.MAAZEL.conducts.RAVEL.flac"
+ },
+ {
+  "id": "t0661",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0661.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\073.Maazel.-.LORIN.MAAZEL.conducts.RAVEL.flac"
+ },
+ {
+  "id": "t0662",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0662.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\073.Maazel.-.LORIN.MAAZEL.conducts.RAVEL.flac"
+ },
+ {
+  "id": "t0663",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0663.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\074.Gatti.-.RESPIGHI.Roman.Trilogy.flac"
+ },
+ {
+  "id": "t0664",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0664.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\074.Gatti.-.RESPIGHI.Roman.Trilogy.flac"
+ },
+ {
+  "id": "t0665",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0665.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\074.Gatti.-.RESPIGHI.Roman.Trilogy.flac"
+ },
+ {
+  "id": "t0666",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0666.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\074.Gatti.-.RESPIGHI.Roman.Trilogy.flac"
+ },
+ {
+  "id": "t0667",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0667.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\074.Gatti.-.RESPIGHI.Roman.Trilogy.flac"
+ },
+ {
+  "id": "t0668",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0668.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\074.Gatti.-.RESPIGHI.Roman.Trilogy.flac"
+ },
+ {
+  "id": "t0669",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0669.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\075.Reiner.-.Bartok.Concerto.for.Orchestra.flac"
+ },
+ {
+  "id": "t0670",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0670.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\075.Reiner.-.Bartok.Concerto.for.Orchestra.flac"
+ },
+ {
+  "id": "t0671",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0671.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\075.Reiner.-.Bartok.Concerto.for.Orchestra.flac"
+ },
+ {
+  "id": "t0672",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0672.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\075.Reiner.-.Bartok.Concerto.for.Orchestra.flac"
+ },
+ {
+  "id": "t0673",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0673.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\075.Reiner.-.Bartok.Concerto.for.Orchestra.flac"
+ },
+ {
+  "id": "t0674",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0674.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\075.Reiner.-.Bartok.Concerto.for.Orchestra.flac"
+ },
+ {
+  "id": "t0675",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0675.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\075.Reiner.-.Bartok.Concerto.for.Orchestra.flac"
+ },
+ {
+  "id": "t0676",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0676.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\077.Ozawa.-.Prokofiev.Peter.and.the.Wolf.&.etc.flac"
+ },
+ {
+  "id": "t0677",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0677.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\077.Ozawa.-.Prokofiev.Peter.and.the.Wolf.&.etc.flac"
+ },
+ {
+  "id": "t0678",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0678.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\077.Ozawa.-.Prokofiev.Peter.and.the.Wolf.&.etc.flac"
+ },
+ {
+  "id": "t0679",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0679.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\077.Ozawa.-.Prokofiev.Peter.and.the.Wolf.&.etc.flac"
+ },
+ {
+  "id": "t0680",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0680.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\077.Ozawa.-.Prokofiev.Peter.and.the.Wolf.&.etc.flac"
+ },
+ {
+  "id": "t0681",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0681.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\077.Ozawa.-.Prokofiev.Peter.and.the.Wolf.&.etc.flac"
+ },
+ {
+  "id": "t0682",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0682.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\077.Ozawa.-.Prokofiev.Peter.and.the.Wolf.&.etc.flac"
+ },
+ {
+  "id": "t0683",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0683.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\077.Ozawa.-.Prokofiev.Peter.and.the.Wolf.&.etc.flac"
+ },
+ {
+  "id": "t0684",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0684.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\078.Thomas.-.Gershwin.Phapsody.in.Blue.&.An.American.in.Paris.flac"
+ },
+ {
+  "id": "t0685",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0685.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\078.Thomas.-.Gershwin.Phapsody.in.Blue.&.An.American.in.Paris.flac"
+ },
+ {
+  "id": "t0686",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0686.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\078.Thomas.-.Gershwin.Phapsody.in.Blue.&.An.American.in.Paris.flac"
+ },
+ {
+  "id": "t0687",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0687.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\078.Thomas.-.Gershwin.Phapsody.in.Blue.&.An.American.in.Paris.flac"
+ },
+ {
+  "id": "t0688",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0688.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\078.Thomas.-.Gershwin.Phapsody.in.Blue.&.An.American.in.Paris.flac"
+ },
+ {
+  "id": "t0689",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0689.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\078.Thomas.-.Gershwin.Phapsody.in.Blue.&.An.American.in.Paris.flac"
+ },
+ {
+  "id": "t0690",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0690.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\078.Thomas.-.Gershwin.Phapsody.in.Blue.&.An.American.in.Paris.flac"
+ },
+ {
+  "id": "t0691",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0691.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\078.Thomas.-.Gershwin.Phapsody.in.Blue.&.An.American.in.Paris.flac"
+ },
+ {
+  "id": "t0692",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0692.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\079.Yamashita.-.Rodrigo.Concerto.de.Aranjuez.flac"
+ },
+ {
+  "id": "t0693",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0693.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\079.Yamashita.-.Rodrigo.Concerto.de.Aranjuez.flac"
+ },
+ {
+  "id": "t0694",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0694.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\079.Yamashita.-.Rodrigo.Concerto.de.Aranjuez.flac"
+ },
+ {
+  "id": "t0695",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0695.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\079.Yamashita.-.Rodrigo.Concerto.de.Aranjuez.flac"
+ },
+ {
+  "id": "t0696",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0696.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\079.Yamashita.-.Rodrigo.Concerto.de.Aranjuez.flac"
+ },
+ {
+  "id": "t0697",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0697.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\080.Slatkin.-.Leroy.Anderson.Favorites.flac"
+ },
+ {
+  "id": "t0698",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0698.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\080.Slatkin.-.Leroy.Anderson.Favorites.flac"
+ },
+ {
+  "id": "t0699",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0699.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\080.Slatkin.-.Leroy.Anderson.Favorites.flac"
+ },
+ {
+  "id": "t0700",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0700.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\080.Slatkin.-.Leroy.Anderson.Favorites.flac"
+ },
+ {
+  "id": "t0701",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0701.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\080.Slatkin.-.Leroy.Anderson.Favorites.flac"
+ },
+ {
+  "id": "t0702",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0702.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\080.Slatkin.-.Leroy.Anderson.Favorites.flac"
+ },
+ {
+  "id": "t0703",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0703.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\080.Slatkin.-.Leroy.Anderson.Favorites.flac"
+ },
+ {
+  "id": "t0704",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0704.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\080.Slatkin.-.Leroy.Anderson.Favorites.flac"
+ },
+ {
+  "id": "t0705",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0705.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\082.Temirkanov.-.Shostakovich.Symph.5.flac"
+ },
+ {
+  "id": "t0706",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0706.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\082.Temirkanov.-.Shostakovich.Symph.5.flac"
+ },
+ {
+  "id": "t0707",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0707.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\082.Temirkanov.-.Shostakovich.Symph.5.flac"
+ },
+ {
+  "id": "t0708",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0708.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\082.Temirkanov.-.Shostakovich.Symph.5.flac"
+ },
+ {
+  "id": "t0709",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0709.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\082.Temirkanov.-.Shostakovich.Symph.5.flac"
+ },
+ {
+  "id": "t0710",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0710.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\082.Temirkanov.-.Shostakovich.Symph.5.flac"
+ },
+ {
+  "id": "t0711",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0711.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\082.Temirkanov.-.Shostakovich.Symph.5.flac"
+ },
+ {
+  "id": "t0712",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0712.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\082.Temirkanov.-.Shostakovich.Symph.5.flac"
+ },
+ {
+  "id": "t0713",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0713.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\090.Petri.-.Lars.Hannibal.Air.flac"
+ },
+ {
+  "id": "t0714",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0714.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\090.Petri.-.Lars.Hannibal.Air.flac"
+ },
+ {
+  "id": "t0715",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0715.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\090.Petri.-.Lars.Hannibal.Air.flac"
+ },
+ {
+  "id": "t0716",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0716.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\090.Petri.-.Lars.Hannibal.Air.flac"
+ },
+ {
+  "id": "t0717",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0717.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\090.Petri.-.Lars.Hannibal.Air.flac"
+ },
+ {
+  "id": "t0718",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0718.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\090.Petri.-.Lars.Hannibal.Air.flac"
+ },
+ {
+  "id": "t0719",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0719.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\090.Petri.-.Lars.Hannibal.Air.flac"
+ },
+ {
+  "id": "t0720",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0720.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\090.Petri.-.Lars.Hannibal.Air.flac"
+ },
+ {
+  "id": "t0721",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0721.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\091.Yamashita.-.Pictures.At.An.Exhibition.&.etc.flac"
+ },
+ {
+  "id": "t0722",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0722.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\091.Yamashita.-.Pictures.At.An.Exhibition.&.etc.flac"
+ },
+ {
+  "id": "t0723",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0723.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\091.Yamashita.-.Pictures.At.An.Exhibition.&.etc.flac"
+ },
+ {
+  "id": "t0724",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0724.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\091.Yamashita.-.Pictures.At.An.Exhibition.&.etc.flac"
+ },
+ {
+  "id": "t0725",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0725.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\092.Bream.&.Williams.-.Live.flac"
+ },
+ {
+  "id": "t0726",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0726.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\092.Bream.&.Williams.-.Live.flac"
+ },
+ {
+  "id": "t0727",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0727.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\092.Bream.&.Williams.-.Live.flac"
+ },
+ {
+  "id": "t0728",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0728.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\092.Bream.&.Williams.-.Live.flac"
+ },
+ {
+  "id": "t0729",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0729.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\092.Bream.&.Williams.-.Live.flac"
+ },
+ {
+  "id": "t0730",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0730.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\092.Bream.&.Williams.-.Live.flac"
+ },
+ {
+  "id": "t0731",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0731.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\092.Bream.&.Williams.-.Live.flac"
+ },
+ {
+  "id": "t0732",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0732.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\092.Bream.&.Williams.-.Live.flac"
+ },
+ {
+  "id": "t0733",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0733.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\095.Kondrashin.-.Khachaturian,.Kabalevsky,.&.etc.flac"
+ },
+ {
+  "id": "t0734",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0734.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\095.Kondrashin.-.Khachaturian,.Kabalevsky,.&.etc.flac"
+ },
+ {
+  "id": "t0735",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0735.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\095.Kondrashin.-.Khachaturian,.Kabalevsky,.&.etc.flac"
+ },
+ {
+  "id": "t0736",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0736.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\095.Kondrashin.-.Khachaturian,.Kabalevsky,.&.etc.flac"
+ },
+ {
+  "id": "t0737",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0737.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\095.Kondrashin.-.Khachaturian,.Kabalevsky,.&.etc.flac"
+ },
+ {
+  "id": "t0738",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0738.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\096.Tomita.-.THE.COSMOS.OF.TOMITA.flac"
+ },
+ {
+  "id": "t0739",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0739.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\096.Tomita.-.THE.COSMOS.OF.TOMITA.flac"
+ },
+ {
+  "id": "t0740",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0740.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\096.Tomita.-.THE.COSMOS.OF.TOMITA.flac"
+ },
+ {
+  "id": "t0741",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0741.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\096.Tomita.-.THE.COSMOS.OF.TOMITA.flac"
+ },
+ {
+  "id": "t0742",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0742.m4a",
+  "repo": "timegem-impression-modern",
+  "src": "D:\\音乐修养大全\\印象派与近代\\096.Tomita.-.THE.COSMOS.OF.TOMITA.flac"
+ },
+ {
+  "id": "t0743",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0743.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\100.Anderson.-.He's.Got.the.Whole.World.in.His.Hands.flac"
+ },
+ {
+  "id": "t0744",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0744.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\100.Anderson.-.He's.Got.the.Whole.World.in.His.Hands.flac"
+ },
+ {
+  "id": "t0745",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0745.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\100.Anderson.-.He's.Got.the.Whole.World.in.His.Hands.flac"
+ },
+ {
+  "id": "t0746",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0746.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\100.Anderson.-.He's.Got.the.Whole.World.in.His.Hands.flac"
+ },
+ {
+  "id": "t0747",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0747.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\100.Anderson.-.He's.Got.the.Whole.World.in.His.Hands.flac"
+ },
+ {
+  "id": "t0748",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0748.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\100.Anderson.-.He's.Got.the.Whole.World.in.His.Hands.flac"
+ },
+ {
+  "id": "t0749",
+  "path": "D:\\Program Files\\workbuddyproject\\WorkBuddy-Output\\timegem\\music_work\\lib_128k\\audio\\t0749.m4a",
+  "repo": "timegem-impression-modern-2",
+  "src": "D:\\音乐修养大全\\印象派与近代\\100.Anderson.-.He's.Got.the.Whole.World.in.His.Hands.flac"
+ }
+]
